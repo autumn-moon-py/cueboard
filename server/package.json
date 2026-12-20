@@ -1,0 +1,10 @@
+{
+  "name": "cueboard-room-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler dev --port 8788",
+    "deploy": "npx wrangler deploy",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}

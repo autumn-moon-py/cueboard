@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+release/
+desktop/bin/
+build/
+.wrangler/
+
+# 预构建的 Excalidraw 白板静态包（体积大，需单独补齐）
+web/public/whiteboard/
+
+# 运行/调试产物
+.screenshots/
+*.log
+
+# 本地环境与系统文件
+.env
+.env.*
+.dev.vars*
+.DS_Store
+Thumbs.db

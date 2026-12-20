@@ -1,0 +1,9 @@
+{
+  "name": "cueboard-free-tier-probe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler dev --port 8787",
+    "probe": "node scripts/probe.mjs"
+  }
+}

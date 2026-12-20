@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "formatVersion": 1,
+  "name": "主持中枢项目",
+  "currentMode": "scene",
+  "canvas": {
+    "width": 1920.0,
+    "height": 1080.0
+  },
+  "root": {
+    "id": "root",
+    "type": "group",
+    "name": "根节点",
+    "visible": true,
+    "locked": false,
+    "opacity": 1.0,
+    "transform": {
+      "x": 0.0,
+      "y": 0.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    "children": [
+      {
+        "id": "group_cg",
+        "type": "group",
+        "name": "CG",
+        "visible": true,
+        "locked": false,
+        "opacity": 1.0,
+        "transform": {
+          "x": 0.0,
+          "y": 0.0,
+          "scale": 1.0,
+          "rotation": 0.0
+        },
+        "children": []
+      },
+      {
+        "id": "group_npc",
+        "type": "group",
+        "name": "NPC",
+        "visible": true,
+        "locked": false,
+        "opacity": 1.0,
+        "transform": {
+          "x": 0.0,
+          "y": 0.0,
+          "scale": 1.0,
+          "rotation": 0.0
+        },
+        "children": [
+          {
+            "id": "img_8",
+            "type": "image",
+            "name": "伴启介",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 810.0,
+              "y": 825.5688854489164,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\伴启介.png"
+          },
+          {
+            "id": "img_7",
+            "type": "image",
+            "name": "七海绫目",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 510.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\七海绫目.png"
+          },
+          {
+            "id": "img_9",
+            "type": "image",
+            "name": "古泽帝吾",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 810.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\古泽帝吾.png"
+          },
+          {
+            "id": "img_10",
+            "type": "image",
+            "name": "美绪",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 1110.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\美绪.png"
+          }
+        ]
+      },
+      {
+        "id": "group_player",
+        "type": "group",
+        "name": "玩家",
+        "visible": true,
+        "locked": false,
+        "opacity": 1.0,
+        "transform": {
+          "x": 0.0,
+          "y": 0.0,
+          "scale": 1.0,
+          "rotation": 0.0
+        },
+        "children": []
+      },
+      {
+        "id": "group_background",
+        "type": "group",
+        "name": "背景",
+        "visible": true,
+        "locked": false,
+        "opacity": 1.0,
+        "transform": {
+          "x": 0.0,
+          "y": 0.0,
+          "scale": 1.0,
+          "rotation": 0.0
+        },
+        "children": [
+          {
+            "id": "img_15",
+            "type": "image",
+            "name": "车站",
+            "visible": true,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\车站.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_12",
+            "type": "image",
+            "name": "街道",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\街道.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_1",
+            "type": "image",
+            "name": "俯瞰杉",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": -464.0,
+              "y": -260.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\俯瞰杉.png"
+          },
+          {
+            "id": "img_11",
+            "type": "image",
+            "name": "海洋研究所",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\海洋研究所.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_13",
+            "type": "image",
+            "name": "图书馆",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\图书馆.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_2",
+            "type": "image",
+            "name": "政府",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\a.共用素材\\政府.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_14",
+            "type": "image",
+            "name": "林地",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\半现实都市\\资源\\林地.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_6",
+            "type": "image",
+            "name": "室内",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\a.共用素材\\室内.png",
+            "width": 1920.0,
+            "height": 1080.0
+          },
+          {
+            "id": "img_4",
+            "type": "image",
+            "name": "城市晚上",
+            "visible": false,
+            "locked": false,
+            "opacity": 1.0,
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale": 1.0,
+              "rotation": 0.0
+            },
+            "asset": "D:\\跑团\\模组\\COC\\七伏市奇谭\\a.共用素材\\城市晚上.png",
+            "width": 1920.0,
+            "height": 1080.0
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "tracks": [
+      {
+        "id": "track_1",
+        "name": "Lost My Pieces",
+        "asset": "D:\\跑团\\BGM\\Lost My Pieces.mp3",
+        "tags": [
+          "导入 记忆消失"
+        ]
+      },
+      {
+        "id": "track_2",
+        "name": "城市白昼底噪",
+        "asset": "D:\\跑团\\BGM\\城市白昼底噪.mp3",
+        "tags": [
+          "调查"
+        ]
+      },
+      {
+        "id": "track_3",
+        "name": "图书馆",
+        "asset": "D:\\跑团\\BGM\\图书馆.mp3"
+      },
+      {
+        "id": "track_4",
+        "name": "线索推进",
+        "asset": "D:\\跑团\\BGM\\线索推进.mp3"
+      },
+      {
+        "id": "track_5",
+        "name": "目睹异常",
+        "asset": "D:\\跑团\\BGM\\目睹异常.mp3"
+      },
+      {
+        "id": "track_6",
+        "name": "事故发生前",
+        "asset": "D:\\跑团\\BGM\\事故发生前.mp3",
+        "tags": [
+          "转移推进"
+        ]
+      },
+      {
+        "id": "track_7",
+        "name": "Apollo and Marsyas",
+        "asset": "D:\\跑团\\BGM\\Apollo and Marsyas.mp3",
+        "tags": [
+          "面见古泽帝吾"
+        ]
+      },
+      {
+        "id": "track_11",
+        "name": "室内",
+        "asset": "D:\\跑团\\BGM\\室内.mp3",
+        "tags": [
+          "寻找重要之人"
+        ]
+      },
+      {
+        "id": "track_13",
+        "name": "东京上空",
+        "asset": "D:\\跑团\\BGM\\东京上空.mp3",
+        "tags": [
+          "天上之海"
+        ]
+      },
+      {
+        "id": "track_9",
+        "name": "仪式准备",
+        "asset": "D:\\跑团\\BGM\\仪式准备.mp3",
+        "tags": [
+          "进塔"
+        ]
+      },
+      {
+        "id": "track_10",
+        "name": "仪式进行",
+        "asset": "D:\\跑团\\BGM\\仪式进行.mp3",
+        "tags": [
+          "决战"
+        ]
+      },
+      {
+        "id": "track_12",
+        "name": "神淨討魔 逆火",
+        "asset": "D:\\跑团\\BGM\\神淨討魔 逆火.mp3",
+        "tags": [
+          "决战2"
+        ]
+      },
+      {
+        "id": "track_8",
+        "name": "SAIKAI",
+        "asset": "D:\\跑团\\BGM\\SAIKAI.mp3",
+        "tags": [
+          "结局"
+        ]
+      }
+    ],
+    "state": {
+      "currentTrackId": "track_1",
+      "loop": true,
+      "volume": 0.2,
+      "isPlaying": false
+    }
+  },
+  "battle": {
+    "library": {
+      "npcTemplates": [],
+      "playerResources": []
+    },
+    "defaultRoster": [],
+    "workspace": {
+      "entities": [],
+      "selectedEntityId": null,
+      "outputShowingBattle": false
+    },
+    "uiState": {
+      "currentPage": "workspace"
+    },
+    "animation": {
+      "triggerId": 0,
+      "activeEntityId": null,
+      "targetEntityId": null,
+      "activeAction": null,
+      "targetAction": null
+    }
+  },
+  "uiState": {
+    "collapsedGroupIds": [
+      "group_npc"
+    ],
+    "outputScaleMode": "stretch",
+    "layerTreePanelCollapsed": false,
+    "notesPanelCollapsed": true,
+    "notesText": "PC1转移:0\nPC2转移:0\nPC3转移:0\nPC4转移:0\n法夫罗茨基现象:\n遭遇范库斯凯:×\n转移推进:\n俯瞰杉:\n见古泽帝吾:\n海角塔:\n图书馆:\n市政府:\n伴启介家:\n海洋研究所:\n获取雷石:\n学习唤雷:\n持有无名祭祀书:\n天上马尾藻海显现:\n持有无名祭祀书残页:\n超越转移对象:七伏\n知晓克苏鲁:\n知晓莎布尼古拉斯:\n\n\n\n"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "cueboard-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cueboard 主持人 Windows 桌面端（支持系统声音采集）",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "top.subrecovery.cueboard.desktop",
+    "productName": "CueboardHost",
+    "artifactName": "CueboardHost-${version}.${ext}",
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "transcript-bridge.cjs",
+      "logger.cjs"
+    ],
+    "extraResources": [
+      {
+        "from": "bin",
+        "to": "bin",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}

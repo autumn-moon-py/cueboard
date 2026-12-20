@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>跑团会话台</title>
+    <script>
+      // 在首屏渲染前同步判定横竖屏布局，避免等 React 与房间数据加载后才切换
+      (function () {
+        var query = window.matchMedia(
+          "(orientation: portrait) and (max-width: 1200px), (max-width: 760px)",
+        );
+        var apply = function () {
+          document.documentElement.classList.toggle("is-portrait", query.matches);
+        };
+        apply();
+        if (query.addEventListener) query.addEventListener("change", apply);
+        else if (query.addListener) query.addListener(apply);
+        window.addEventListener("orientationchange", apply);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
